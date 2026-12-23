@@ -7,10 +7,15 @@ Website for **Surbano's Eatery** (Polangui Market / Bichara Bldg. & Polangui Nig
 - **Surbano's Eatery (Polangui):** https://www.facebook.com/profile.php?id=100084415201070
 - **Surbano's SISIG (Ligao City):** https://www.facebook.com/Surbanosisig
 
-## Local Preview
+## Meta Messenger API Chat Bridge
+
+The site includes a floating **Message us** chat widget backed by Vercel Serverless Functions (`api/webhook.js`, `api/chat/*.js`). See [META_SETUP.md](./META_SETUP.md) for connecting your Meta Developer App and Facebook Page credentials.
+
+## Local Preview & Tests
 
 ```bash
 node serve.mjs
+npm test
 ```
 
 Then open `http://localhost:4173`.

@@ -1,0 +1,9 @@
+{
+  "name": "surbanos-eatery",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node serve.mjs",
+    "test": "node --test test/chat.test.mjs"
+  }
+}
